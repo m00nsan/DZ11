@@ -1,0 +1,1044 @@
+<!DOCTYPE html>
+<html amp lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,minimum-scale=1,initial-scale=1">
+  <meta name="description" content="ActiveBox — your favorite one page multi purpose template">
+  <title>ActiveBox — One Page Multi Purpose Template</title>
+  <link rel="canonical" href="index.html">
+<script async src="https://cdn.ampproject.org/v0.js"></script>
+<script async custom-element="amp-bind" src="https://cdn.ampproject.org/v0/amp-bind-0.1.js"></script>
+<style amp-boilerplate>body{-webkit-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-moz-animation:-amp-start 8s steps(1,end) 0s 1 normal both;-ms-animation:-amp-start 8s steps(1,end) 0s 1 normal both;animation:-amp-start 8s steps(1,end) 0s 1 normal both}@-webkit-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-moz-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-ms-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@-o-keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}@keyframes -amp-start{from{visibility:hidden}to{visibility:visible}}</style><noscript><style amp-boilerplate>body{-webkit-animation:none;-moz-animation:none;-ms-animation:none;animation:none}</style></noscript>
+<style amp-custom>
+@font-face {
+  font-family: 'Raleway';
+  src: url("fonts/raleway-latin-300-normal.woff2") format("woff2");
+  font-weight: 300;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Raleway';
+  src: url("fonts/raleway-latin-400-normal.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Raleway';
+  src: url("fonts/raleway-latin-600-normal.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Raleway';
+  src: url("fonts/raleway-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Open Sans';
+  src: url("fonts/open-sans-latin-700-normal.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+}
+@font-face {
+  font-family: 'Cardo';
+  src: url("fonts/cardo-latin-400-italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+}
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: 'Raleway', Arial, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #6c7279;
+  background-color: #ffffff;
+}
+amp-img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+h1,
+h2,
+h3,
+p,
+blockquote,
+address {
+  margin: 0;
+}
+address {
+  font-style: normal;
+}
+button {
+  font: inherit;
+  cursor: pointer;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+.btn {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 203px;
+  min-height: 48px;
+  padding: 10px 30px;
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #ffffff;
+  background-color: #e84545;
+  transition: background-color 0.3s ease;
+}
+.btn:hover,
+.btn:focus {
+  background-color: #e42121;
+}
+.btn--wide {
+  min-width: 284px;
+}
+.masthead {
+  min-height: 750px;
+  color: #ffffff;
+  background: #2b2e4a url("img/hero-bg.jpg") center / cover no-repeat;
+}
+@media (max-width: 767px) {
+  .masthead {
+    min-height: 0;
+    padding-bottom: 80px;
+  }
+}
+.header {
+  position: relative;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 102px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+.header__logo {
+  flex-shrink: 0;
+}
+.header__toggle {
+  display: none;
+}
+.header__burger {
+  display: none;
+  position: relative;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+@media (max-width: 767px) {
+  .header__burger {
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: center;
+  }
+}
+.header__burger-line,
+.header__burger-line::before,
+.header__burger-line::after {
+  display: block;
+  width: 26px;
+  height: 2px;
+  background-color: #ffffff;
+  transition: transform 0.3s ease;
+}
+.header__burger-line {
+  position: relative;
+}
+.header__burger-line::before,
+.header__burger-line::after {
+  content: "";
+  position: absolute;
+  left: 0;
+}
+.header__burger-line::before {
+  top: -8px;
+}
+.header__burger-line::after {
+  top: 8px;
+}
+@media (max-width: 767px) {
+  .nav.nav-open {
+    display: block;
+  }
+}
+.header__burger.menu-open .header__burger-line {
+  background-color: transparent;
+}
+.header__burger.menu-open .header__burger-line::before {
+  transform: translateY(8px) rotate(45deg);
+}
+.header__burger.menu-open .header__burger-line::after {
+  transform: translateY(-8px) rotate(-45deg);
+}
+.nav__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+  align-items: center;
+}
+.nav__item {
+  margin-left: 59px;
+}
+@media (max-width: 991px) {
+  .nav__item {
+    margin-left: 28px;
+  }
+}
+.nav__link {
+  display: block;
+  padding: 6px 0;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #ffffff;
+  border-bottom: 2px solid transparent;
+  transition: border-color 0.3s ease;
+}
+.nav__link:hover,
+.nav__link:focus {
+  border-bottom-color: #e84545;
+}
+@media (max-width: 767px) {
+  .nav {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -15px;
+    right: -15px;
+    z-index: 10;
+    padding: 10px 0;
+    background-color: rgba(43, 46, 74, 0.97);
+  }
+  .nav__list {
+    flex-direction: column;
+  }
+  .nav__item {
+    margin: 0;
+  }
+  .nav__link {
+    padding: 12px 0;
+  }
+}
+.hero {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  padding-top: 150px;
+  text-align: center;
+}
+.hero__title {
+  max-width: 900px;
+  font-family: 'Open Sans', Arial, sans-serif;
+  font-size: 65px;
+  font-weight: 700;
+  line-height: 71px;
+  text-transform: uppercase;
+}
+.hero__text {
+  max-width: 920px;
+  margin-top: 38px;
+  font-size: 22px;
+  line-height: 33px;
+}
+.hero .btn {
+  margin-top: 72px;
+}
+@media (max-width: 991px) {
+  .hero__title {
+    font-size: 50px;
+    line-height: 56px;
+  }
+}
+@media (max-width: 767px) {
+  .hero {
+    padding-top: 80px;
+  }
+  .hero__title {
+    font-size: 34px;
+    line-height: 40px;
+  }
+  .hero__title br {
+    display: none;
+  }
+  .hero__text {
+    margin-top: 24px;
+    font-size: 17px;
+    line-height: 26px;
+  }
+  .hero .btn {
+    margin-top: 40px;
+  }
+}
+@media (max-width: 479px) {
+  .hero__title {
+    font-size: 26px;
+    line-height: 32px;
+  }
+}
+.features {
+  padding: 120px 0 123px;
+}
+.features__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1076px;
+  margin: 0 auto;
+}
+@media (max-width: 767px) {
+  .features {
+    padding: 70px 0 30px;
+  }
+}
+.feature {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  width: 296px;
+  margin-bottom: 74px;
+  text-align: center;
+}
+.feature:nth-last-child(-n + 3) {
+  margin-bottom: 0;
+}
+.feature__icon {
+  height: 60px;
+  width: auto;
+}
+.feature__title {
+  margin-top: 34px;
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1;
+  color: #2d3033;
+}
+.feature__text {
+  margin-top: 22px;
+  line-height: 21px;
+}
+@media (max-width: 1199px) {
+  .feature {
+    flex: 0 0 auto;
+    width: calc(100% / 3 - 40px);
+  }
+}
+@media (max-width: 991px) {
+  .feature {
+    flex: 0 0 auto;
+    width: calc(100% / 2 - 40px);
+  }
+  .feature:nth-last-child(-n + 3) {
+    margin-bottom: 60px;
+  }
+  .feature:nth-last-child(-n + 2) {
+    margin-bottom: 0;
+  }
+}
+@media (max-width: 767px) {
+  .feature {
+    width: 100%;
+    max-width: 400px;
+    margin: 0 auto 50px;
+  }
+  .feature:nth-last-child(-n + 3),
+  .feature:nth-last-child(-n + 2) {
+    margin-bottom: 50px;
+  }
+}
+.works__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: stretch;
+}
+.work {
+  flex: 0 0 auto;
+  width: calc(100% / 4 - 0px);
+  border: 1px solid #2b2e4a;
+}
+@media (max-width: 991px) {
+  .work {
+    flex: 0 0 auto;
+    width: calc(100% / 2 - 0px);
+  }
+}
+@media (max-width: 479px) {
+  .work {
+    flex: 0 0 auto;
+    width: calc(100% / 1 - 0px);
+  }
+}
+.work__link {
+  position: relative;
+  display: block;
+  height: 100%;
+  overflow: hidden;
+}
+.work__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.work__info {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  color: #ffffff;
+  text-align: center;
+  background-color: rgba(232, 69, 69, 0.9);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.work__name {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.work__type {
+  margin-top: 8px;
+}
+.work__link:hover .work__info,
+.work__link:focus .work__info {
+  opacity: 1;
+}
+.work__link:hover .work__img,
+.work__link:focus .work__img {
+  transform: scale(1.05);
+}
+.team {
+  padding: 100px 0 97px;
+}
+.team__list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: stretch;
+}
+@media (max-width: 767px) {
+  .team {
+    padding: 70px 0 30px;
+  }
+}
+.member {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+  width: 270px;
+}
+.member__photo {
+  width: 100%;
+}
+.member__name {
+  margin-top: 28px;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.2;
+  color: #2d3033;
+}
+.member__role {
+  margin-top: 8px;
+  font-size: 13px;
+  font-weight: 400;
+  text-transform: uppercase;
+  color: #e84545;
+}
+.member__text {
+  flex-grow: 1;
+  margin-top: 24px;
+  line-height: 21px;
+}
+.member .social {
+  margin-top: 28px;
+}
+@media (max-width: 1199px) {
+  .member {
+    flex: 0 0 auto;
+    width: calc(100% / 4 - 30px);
+  }
+}
+@media (max-width: 991px) {
+  .member {
+    flex: 0 0 auto;
+    width: calc(100% / 2 - 30px);
+    margin-bottom: 50px;
+  }
+}
+@media (max-width: 479px) {
+  .member {
+    width: 100%;
+    max-width: 320px;
+    margin: 0 auto 50px;
+  }
+}
+.social {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: center;
+}
+.social__item + .social__item {
+  margin-left: 2px;
+}
+.social__link {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  width: 43px;
+  height: 44px;
+  color: #c4c4c4;
+  border: 1px solid #e5e5e5;
+  transition: color 0.3s ease, border-color 0.3s ease, background-color 0.3s ease;
+}
+.social__link:hover,
+.social__link:focus {
+  color: #ffffff;
+  border-color: #e84545;
+  background-color: #e84545;
+}
+.social__icon {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+.social--light .social__item + .social__item {
+  margin-left: 4px;
+}
+.social--light .social__link {
+  color: #ffffff;
+  border: 2px solid #ffffff;
+}
+.testimonials {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: stretch;
+  min-height: 503px;
+}
+.testimonials__photo,
+.testimonials__content {
+  flex: 1 1 50%;
+}
+.testimonials__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.testimonials__content {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 40px 30px 40px 86px;
+  background-color: #533549;
+}
+.testimonials__inner {
+  max-width: 510px;
+}
+@media (max-width: 991px) {
+  .testimonials {
+    flex-direction: column;
+  }
+  .testimonials__photo {
+    height: 420px;
+  }
+  .testimonials__content {
+    justify-content: center;
+    padding: 70px 30px;
+  }
+}
+@media (max-width: 767px) {
+  .testimonials__photo {
+    height: 300px;
+  }
+}
+.quote {
+  color: #ffffff;
+}
+.quote__text {
+  font-family: 'Cardo', Georgia, serif;
+  font-size: 36px;
+  font-style: italic;
+  line-height: 42px;
+}
+.quote__author {
+  margin-top: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+@media (max-width: 767px) {
+  .quote__text {
+    font-size: 26px;
+    line-height: 32px;
+  }
+}
+.dots {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  align-items: center;
+  margin-top: 62px;
+}
+.dots__item {
+  width: 15px;
+  height: 15px;
+  margin: 0 2.5px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.2);
+  transition: background-color 0.3s ease;
+}
+.dots__item:hover,
+.dots__item:focus,
+.dots__item--active {
+  background-color: #ffffff;
+}
+.download {
+  padding: 96px 0 98px;
+  text-align: center;
+}
+.download .container {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+}
+.download__title {
+  font-size: 28px;
+  font-weight: 300;
+  line-height: 1.2;
+  color: #2d3033;
+}
+.download__text {
+  margin-top: 14px;
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #2d3033;
+}
+.download .btn {
+  margin-top: 38px;
+}
+@media (max-width: 767px) {
+  .download {
+    padding: 70px 0;
+  }
+  .download__title {
+    font-size: 22px;
+  }
+  .download .btn {
+    min-width: 0;
+    width: 100%;
+    max-width: 284px;
+  }
+}
+.footer {
+  color: #ffffff;
+  text-align: center;
+}
+.footer__top {
+  padding: 72px 0 87px;
+  background-color: #3a3e64;
+}
+.footer__cols {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  max-width: 1030px;
+  margin: 0 auto;
+}
+.footer__col {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: flex-start;
+  align-items: center;
+  flex-direction: column;
+  width: 330px;
+}
+.footer__title {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  line-height: 1;
+}
+.footer__text {
+  margin-top: 22px;
+  line-height: 22.5px;
+}
+.footer .social {
+  margin-top: 20px;
+}
+.footer__bottom {
+  padding: 26px 0;
+  background-color: #313454;
+}
+@media (max-width: 991px) {
+  .footer__col {
+    width: 30%;
+  }
+}
+@media (max-width: 767px) {
+  .footer__top {
+    padding: 50px 0 10px;
+  }
+  .footer__cols {
+    flex-direction: column;
+    align-items: center;
+  }
+  .footer__col {
+    width: 100%;
+    max-width: 340px;
+    margin-bottom: 40px;
+  }
+}
+.copyright {
+  line-height: 22.5px;
+  color: #808080;
+}
+.copyright__heart {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  vertical-align: -1px;
+  fill: #e84545;
+}
+.copyright__link {
+  color: #ffffff;
+  transition: color 0.3s ease;
+}
+.copyright__link:hover,
+.copyright__link:focus {
+  color: #e84545;
+}
+
+.header__burger {border:0;background:transparent;padding:0;}
+.testimonials__photo {position:relative;min-width:0;}
+.work__img img,.testimonials__img img {object-fit:cover;}
+@media(max-width:991px){.testimonials__photo{flex:none;}}
+
+</style>
+</head>
+<body>
+<amp-state id="testimonialsData"><script type="application/json">{"quotes": [{"text": "“Aenean lacinia bibendum nulla sed consectetur. Cras mattis consectetur purus sit amet fermentum...”", "author": "John Doe, Art Director at ABC"}, {"text": "“Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Donec sed odio dui. Aenean eu leo quam...”", "author": "Susan Sims, Interaction Designer at XYZ"}, {"text": "“Vestibulum id ligula porta felis euismod semper. Maecenas faucibus mollis interdum...”", "author": "Mark Lee, Product Manager at QWE"}, {"text": "“Nullam id dolor id nibh ultricies vehicula ut id elit. Etiam porta sem malesuada magna...”", "author": "Anna Ross, Developer at RTY"}, {"text": "“Donec ullamcorper nulla non metus auctor fringilla. Curabitur blandit tempus porttitor...”", "author": "Kevin Hart, CEO at UIO"}]}</script></amp-state>
+
+  
+  <header class="masthead" id="top">
+    <div class="container">
+      <div class="header">
+        <a class="header__logo" href="#top">
+          <amp-img src="img/logo.png" width="189" height="24" alt="ActiveBox" layout="fixed"></amp-img>
+        </a>
+
+        <button type="button" class="header__burger" on="tap:AMP.setState({menuOpen: !menuOpen})" [class]="menuOpen ? 'header__burger menu-open' : 'header__burger'" aria-label="Open menu" [aria-expanded]="menuOpen ? 'true' : 'false'" aria-expanded="false">
+          <span class="visually-hidden">Open menu</span>
+          <span class="header__burger-line"></span>
+        </button>
+
+        <nav class="nav" [class]="menuOpen ? 'nav nav-open' : 'nav'" aria-label="Main navigation">
+          <ul class="nav__list">
+            <li class="nav__item"><a class="nav__link" on="tap:AMP.setState({menuOpen: false})" href="#features">Features</a></li>
+            <li class="nav__item"><a class="nav__link" on="tap:AMP.setState({menuOpen: false})" href="#works">Works</a></li>
+            <li class="nav__item"><a class="nav__link" on="tap:AMP.setState({menuOpen: false})" href="#team">Our Team</a></li>
+            <li class="nav__item"><a class="nav__link" on="tap:AMP.setState({menuOpen: false})" href="#testimonials">Testimonials</a></li>
+            <li class="nav__item"><a class="nav__link" on="tap:AMP.setState({menuOpen: false})" href="#download">Download</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="hero">
+        <h1 class="hero__title">Your Favorite One Page <br>Multi Purpose Template</h1>
+        <p class="hero__text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Praesent commodo cursus magna vel scelerisque nisl consectetur et.</p>
+        <a class="btn" href="#features">Find Out More</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="features" id="features">
+      <h2 class="visually-hidden">Features</h2>
+      <div class="container">
+        <ul class="features__list">
+          <li class="feature">
+            <amp-img class="feature__icon" src="img/icon-1.png" width="60" height="60" alt="" layout="fixed"></amp-img>
+            <h3 class="feature__title">Easily Customised</h3>
+            <p class="feature__text">Cras justo odio, dapibus ac facilisis in, egestas eget quam. Nullam quis risus eget urna mollis ornare vel eu leo. Donec ullamcorper nulla</p>
+          </li>
+          <li class="feature">
+            <amp-img class="feature__icon" src="img/icon-2.png" width="73" height="60" alt="" layout="fixed"></amp-img>
+            <h3 class="feature__title">Responsive Ready</h3>
+            <p class="feature__text">Cras justo odio, dapibus ac facilisis in, egestas eget quam. Nullam quis risus eget urna mollis ornare vel eu leo. Donec ullamcorper nulla</p>
+          </li>
+          <li class="feature">
+            <amp-img class="feature__icon" src="img/icon-3.png" width="41" height="60" alt="" layout="fixed"></amp-img>
+            <h3 class="feature__title">Modern Design</h3>
+            <p class="feature__text">Cras justo odio, dapibus ac facilisis in, egestas eget quam. Nullam quis risus eget urna mollis ornare vel eu leo. Donec ullamcorper nulla</p>
+          </li>
+          <li class="feature">
+            <amp-img class="feature__icon" src="img/icon-4.png" width="56" height="60" alt="" layout="fixed"></amp-img>
+            <h3 class="feature__title">Clean Code</h3>
+            <p class="feature__text">Cras justo odio, dapibus ac facilisis in, egestas eget quam. Nullam quis risus eget urna mollis ornare vel eu leo. Donec ullamcorper nulla</p>
+          </li>
+          <li class="feature">
+            <amp-img class="feature__icon" src="img/icon-5.png" width="72" height="60" alt="" layout="fixed"></amp-img>
+            <h3 class="feature__title">Ready to Ship</h3>
+            <p class="feature__text">Cras justo odio, dapibus ac facilisis in, egestas eget quam. Nullam quis risus eget urna mollis ornare vel eu leo. Donec ullamcorper nulla</p>
+          </li>
+          <li class="feature">
+            <amp-img class="feature__icon" src="img/icon-6.png" width="79" height="60" alt="" layout="fixed"></amp-img>
+            <h3 class="feature__title">Download for Free</h3>
+            <p class="feature__text">Cras justo odio, dapibus ac facilisis in, egestas eget quam. Nullam quis risus eget urna mollis ornare vel eu leo. Donec ullamcorper nulla</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <section class="works" id="works">
+      <h2 class="visually-hidden">Works</h2>
+      <ul class="works__list">
+        <li class="work">
+          <a class="work__link" href="#works">
+            <amp-img class="work__img" src="img/work-1.jpg" alt="Stationery and branding items on a table" layout="fill"></amp-img>
+            <span class="work__info"><span class="work__name">Project Name</span><span class="work__type">User Interface Design</span></span>
+          </a>
+        </li>
+        <li class="work">
+          <a class="work__link" href="#works">
+            <amp-img class="work__img" src="img/work-2.jpg" alt="Printed notebooks on a wooden desk" layout="fill"></amp-img>
+            <span class="work__info"><span class="work__name">Project Name</span><span class="work__type">User Interface Design</span></span>
+          </a>
+        </li>
+        <li class="work">
+          <a class="work__link" href="#works">
+            <amp-img class="work__img" src="img/work-3.jpg" alt="Vintage camera" layout="fill"></amp-img>
+            <span class="work__info"><span class="work__name">Project Name</span><span class="work__type">User Interface Design</span></span>
+          </a>
+        </li>
+        <li class="work">
+          <a class="work__link" href="#works">
+            <amp-img class="work__img" src="img/work-4.jpg" alt="Kitchen board with spices" layout="fill"></amp-img>
+            <span class="work__info"><span class="work__name">Project Name</span><span class="work__type">User Interface Design</span></span>
+          </a>
+        </li>
+        <li class="work">
+          <a class="work__link" href="#works">
+            <amp-img class="work__img" src="img/work-5.jpg" alt="Pencils and vintage signs" layout="fill"></amp-img>
+            <span class="work__info"><span class="work__name">Project Name</span><span class="work__type">User Interface Design</span></span>
+          </a>
+        </li>
+        <li class="work">
+          <a class="work__link" href="#works">
+            <amp-img class="work__img" src="img/work-6.jpg" alt="Workshop tools on a wall" layout="fill"></amp-img>
+            <span class="work__info"><span class="work__name">Project Name</span><span class="work__type">User Interface Design</span></span>
+          </a>
+        </li>
+        <li class="work">
+          <a class="work__link" href="#works">
+            <amp-img class="work__img" src="img/work-7.jpg" alt="Wooden letterpress type" layout="fill"></amp-img>
+            <span class="work__info"><span class="work__name">Project Name</span><span class="work__type">User Interface Design</span></span>
+          </a>
+        </li>
+        <li class="work">
+          <a class="work__link" href="#works">
+            <amp-img class="work__img" src="img/work-8.jpg" alt="Dessert plate and coffee" layout="fill"></amp-img>
+            <span class="work__info"><span class="work__name">Project Name</span><span class="work__type">User Interface Design</span></span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+
+    <section class="team" id="team">
+      <h2 class="visually-hidden">Our Team</h2>
+      <div class="container">
+        <ul class="team__list">
+          <li class="member">
+            <amp-img class="member__photo" src="img/team-1.jpg" width="270" height="270" alt="Ruth Woods" layout="responsive"></amp-img>
+            <h3 class="member__name">Ruth Woods</h3>
+            <p class="member__role">Founder, CEO</p>
+            <p class="member__text">Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus. Maecenas sed diam eget risus varius blandit sit amet non magna. Nullam quis risus eget urna mollis ornare vel eu leo.</p>
+            <ul class="social">
+              <li class="social__item"><a class="social__link"  aria-label="Facebook"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6V14h2.7v8z"/></svg></a></li>
+              <li class="social__item"><a class="social__link"  aria-label="Twitter"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 5.9c-.7.3-1.5.5-2.4.6.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1-.8-.8-1.8-1.3-3-1.3-2.3 0-4.1 1.8-4.1 4.1 0 .3 0 .6.1.9-3.4-.2-6.4-1.8-8.4-4.3-.4.6-.6 1.3-.6 2.1 0 1.4.7 2.7 1.8 3.4-.7 0-1.3-.2-1.9-.5 0 2 1.4 3.7 3.3 4.1-.3.1-.7.1-1.1.1-.3 0-.5 0-.8-.1.5 1.6 2 2.8 3.8 2.9-1.4 1.1-3.2 1.8-5.1 1.8H2c1.8 1.2 4 1.8 6.3 1.8 7.5 0 11.7-6.2 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.1z"/></svg></a></li>
+              <li class="social__item"><a class="social__link"  aria-label="LinkedIn"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zm2 2v14h14V5zm1.8 5h2.4v7H6.8zm1.2-3.6a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zM10.6 10h2.3v1c.4-.7 1.2-1.2 2.4-1.2 2.3 0 2.8 1.5 2.8 3.5V17h-2.4v-3.3c0-.9-.1-1.9-1.2-1.9s-1.4.9-1.4 1.8V17h-2.4z"/></svg></a></li>
+            </ul>
+          </li>
+          <li class="member">
+            <amp-img class="member__photo" src="img/team-2.jpg" width="270" height="270" alt="Timothy Reed" layout="responsive"></amp-img>
+            <h3 class="member__name">Timothy Reed</h3>
+            <p class="member__role">Co-Founder, Developer</p>
+            <p class="member__text">Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus. Maecenas sed diam eget risus varius blandit sit amet non magna. Nullam quis risus eget urna mollis ornare vel eu leo.</p>
+            <ul class="social">
+              <li class="social__item"><a class="social__link"  aria-label="Facebook"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6V14h2.7v8z"/></svg></a></li>
+              <li class="social__item"><a class="social__link" aria-label="Twitter"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 5.9c-.7.3-1.5.5-2.4.6.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1-.8-.8-1.8-1.3-3-1.3-2.3 0-4.1 1.8-4.1 4.1 0 .3 0 .6.1.9-3.4-.2-6.4-1.8-8.4-4.3-.4.6-.6 1.3-.6 2.1 0 1.4.7 2.7 1.8 3.4-.7 0-1.3-.2-1.9-.5 0 2 1.4 3.7 3.3 4.1-.3.1-.7.1-1.1.1-.3 0-.5 0-.8-.1.5 1.6 2 2.8 3.8 2.9-1.4 1.1-3.2 1.8-5.1 1.8H2c1.8 1.2 4 1.8 6.3 1.8 7.5 0 11.7-6.2 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.1z"/></svg></a></li>
+              <li class="social__item"><a class="social__link"  aria-label="LinkedIn"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zm2 2v14h14V5zm1.8 5h2.4v7H6.8zm1.2-3.6a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zM10.6 10h2.3v1c.4-.7 1.2-1.2 2.4-1.2 2.3 0 2.8 1.5 2.8 3.5V17h-2.4v-3.3c0-.9-.1-1.9-1.2-1.9s-1.4.9-1.4 1.8V17h-2.4z"/></svg></a></li>
+            </ul>
+          </li>
+          <li class="member">
+            <amp-img class="member__photo" src="img/team-3.jpg" width="270" height="270" alt="Victoria Valdez" layout="responsive"></amp-img>
+            <h3 class="member__name">Victoria Valdez</h3>
+            <p class="member__role">UI Designer</p>
+            <p class="member__text">Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus. Maecenas sed diam eget risus varius blandit sit amet non magna. Nullam quis risus eget urna mollis ornare vel eu leo.</p>
+            <ul class="social">
+              <li class="social__item"><a class="social__link"  aria-label="Facebook"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6V14h2.7v8z"/></svg></a></li>
+              <li class="social__item"><a class="social__link" aria-label="Twitter"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 5.9c-.7.3-1.5.5-2.4.6.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1-.8-.8-1.8-1.3-3-1.3-2.3 0-4.1 1.8-4.1 4.1 0 .3 0 .6.1.9-3.4-.2-6.4-1.8-8.4-4.3-.4.6-.6 1.3-.6 2.1 0 1.4.7 2.7 1.8 3.4-.7 0-1.3-.2-1.9-.5 0 2 1.4 3.7 3.3 4.1-.3.1-.7.1-1.1.1-.3 0-.5 0-.8-.1.5 1.6 2 2.8 3.8 2.9-1.4 1.1-3.2 1.8-5.1 1.8H2c1.8 1.2 4 1.8 6.3 1.8 7.5 0 11.7-6.2 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.1z"/></svg></a></li>
+              <li class="social__item"><a class="social__link"  aria-label="LinkedIn"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zm2 2v14h14V5zm1.8 5h2.4v7H6.8zm1.2-3.6a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zM10.6 10h2.3v1c.4-.7 1.2-1.2 2.4-1.2 2.3 0 2.8 1.5 2.8 3.5V17h-2.4v-3.3c0-.9-.1-1.9-1.2-1.9s-1.4.9-1.4 1.8V17h-2.4z"/></svg></a></li>
+            </ul>
+          </li>
+          <li class="member">
+            <amp-img class="member__photo" src="img/team-4.jpg" width="270" height="270" alt="Beverly Little" layout="responsive"></amp-img>
+            <h3 class="member__name">Beverly Little</h3>
+            <p class="member__role">Data Scientist</p>
+            <p class="member__text">Fusce dapibus, tellus ac cursus commodo, tortor mauris condimentum nibh, ut fermentum massa justo sit amet risus. Maecenas sed diam eget risus varius blandit sit amet non magna. Nullam quis risus eget urna mollis ornare vel eu leo.</p>
+            <ul class="social">
+              <li class="social__item"><a class="social__link"  aria-label="Facebook"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6V14h2.7v8z"/></svg></a></li>
+              <li class="social__item"><a class="social__link" aria-label="Twitter"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 5.9c-.7.3-1.5.5-2.4.6.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1-.8-.8-1.8-1.3-3-1.3-2.3 0-4.1 1.8-4.1 4.1 0 .3 0 .6.1.9-3.4-.2-6.4-1.8-8.4-4.3-.4.6-.6 1.3-.6 2.1 0 1.4.7 2.7 1.8 3.4-.7 0-1.3-.2-1.9-.5 0 2 1.4 3.7 3.3 4.1-.3.1-.7.1-1.1.1-.3 0-.5 0-.8-.1.5 1.6 2 2.8 3.8 2.9-1.4 1.1-3.2 1.8-5.1 1.8H2c1.8 1.2 4 1.8 6.3 1.8 7.5 0 11.7-6.2 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.1z"/></svg></a></li>
+              <li class="social__item"><a class="social__link"  aria-label="LinkedIn"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zm2 2v14h14V5zm1.8 5h2.4v7H6.8zm1.2-3.6a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zM10.6 10h2.3v1c.4-.7 1.2-1.2 2.4-1.2 2.3 0 2.8 1.5 2.8 3.5V17h-2.4v-3.3c0-.9-.1-1.9-1.2-1.9s-1.4.9-1.4 1.8V17h-2.4z"/></svg></a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+
+    <section class="testimonials" id="testimonials">
+      <h2 class="visually-hidden">Testimonials</h2>
+      <div class="testimonials__photo">
+        <amp-img class="testimonials__img" src="img/client.jpg" alt="Smiling client sitting in an armchair with a coffee" layout="fill"></amp-img>
+      </div>
+      <div class="testimonials__content">
+        <div class="testimonials__inner">
+          <blockquote class="quote">
+            <p class="quote__text" id="quote-text" [text]="testimonialsData.quotes[quoteIndex == null ? 1 : quoteIndex].text">“Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Donec sed odio dui. Aenean eu leo quam...”</p>
+            <footer class="quote__author" id="quote-author" [text]="testimonialsData.quotes[quoteIndex == null ? 1 : quoteIndex].author">Susan Sims, Interaction Designer at XYZ</footer>
+          </blockquote>
+          <div class="dots">
+            <button class="dots__item" type="button" aria-label="Testimonial 1" on="tap:AMP.setState({quoteIndex: 0})" [class]="(quoteIndex == null ? 1 : quoteIndex) == 0 ? 'dots__item dots__item--active' : 'dots__item'"></button>
+            <button class="dots__item dots__item--active" type="button" aria-label="Testimonial 2" on="tap:AMP.setState({quoteIndex: 1})" [class]="(quoteIndex == null ? 1 : quoteIndex) == 1 ? 'dots__item dots__item--active' : 'dots__item'"></button>
+            <button class="dots__item" type="button" aria-label="Testimonial 3" on="tap:AMP.setState({quoteIndex: 2})" [class]="(quoteIndex == null ? 1 : quoteIndex) == 2 ? 'dots__item dots__item--active' : 'dots__item'"></button>
+            <button class="dots__item" type="button" aria-label="Testimonial 4" on="tap:AMP.setState({quoteIndex: 3})" [class]="(quoteIndex == null ? 1 : quoteIndex) == 3 ? 'dots__item dots__item--active' : 'dots__item'"></button>
+            <button class="dots__item" type="button" aria-label="Testimonial 5" on="tap:AMP.setState({quoteIndex: 4})" [class]="(quoteIndex == null ? 1 : quoteIndex) == 4 ? 'dots__item dots__item--active' : 'dots__item'"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="download" id="download">
+      <div class="container">
+        <h2 class="download__title">Are You Ready to Start? Download Now For Free!</h2>
+        <p class="download__text">Fusce dapibus, tellus ac cursus commodo</p>
+        <a class="btn btn--wide" href="#download">Download Here</a>
+      </div>
+    </section>
+  </main>
+
+
+  <footer class="footer">
+    <div class="footer__top">
+      <div class="container">
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h3 class="footer__title">Location</h3>
+            <address class="footer__text">3481 Melrose Place<br>Beverly Hills, CA 90210</address>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__title">Share with Love</h3>
+            <ul class="social social--light">
+              <li class="social__item"><a class="social__link"  aria-label="Facebook"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.5 1.6-1.5h1.7V4.4c-.3 0-1.3-.1-2.4-.1-2.4 0-4.1 1.5-4.1 4.2v2.3H7.6V14h2.7v8z"/></svg></a></li>
+              <li class="social__item"><a class="social__link" aria-label="Twitter"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 5.9c-.7.3-1.5.5-2.4.6.9-.5 1.5-1.3 1.8-2.3-.8.5-1.7.8-2.6 1-.8-.8-1.8-1.3-3-1.3-2.3 0-4.1 1.8-4.1 4.1 0 .3 0 .6.1.9-3.4-.2-6.4-1.8-8.4-4.3-.4.6-.6 1.3-.6 2.1 0 1.4.7 2.7 1.8 3.4-.7 0-1.3-.2-1.9-.5 0 2 1.4 3.7 3.3 4.1-.3.1-.7.1-1.1.1-.3 0-.5 0-.8-.1.5 1.6 2 2.8 3.8 2.9-1.4 1.1-3.2 1.8-5.1 1.8H2c1.8 1.2 4 1.8 6.3 1.8 7.5 0 11.7-6.2 11.7-11.7v-.5c.8-.6 1.5-1.3 2-2.1z"/></svg></a></li>
+              <li class="social__item"><a class="social__link"  aria-label="LinkedIn"><svg class="social__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v18H3zm2 2v14h14V5zm1.8 5h2.4v7H6.8zm1.2-3.6a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6zM10.6 10h2.3v1c.4-.7 1.2-1.2 2.4-1.2 2.3 0 2.8 1.5 2.8 3.5V17h-2.4v-3.3c0-.9-.1-1.9-1.2-1.9s-1.4.9-1.4 1.8V17h-2.4z"/></svg></a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h3 class="footer__title">About ActiveBox</h3>
+            <p class="footer__text">Cras justo odio, dapibus ac facilisis in, egestas eget quam. Donec ullamcorper nulla non metus auctor fringilla.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p class="copyright">
+          Copyright © 2015 ActiveBox. All Rights Reserved<br>
+          Made with <svg class="copyright__heart" viewBox="0 0 24 24" aria-label="love" role="img"><path d="M12 21 10.6 19.7C5.4 15 2 11.9 2 8.1 2 5 4.4 2.6 7.5 2.6c1.7 0 3.4.8 4.5 2.1 1.1-1.3 2.8-2.1 4.5-2.1C19.6 2.6 22 5 22 8.1c0 3.8-3.4 6.9-8.6 11.6z"/></svg> by <a class="copyright__link" href="#top">Kamal Chaneman</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  
+
+</body>
+</html>
